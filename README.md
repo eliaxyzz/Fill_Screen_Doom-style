@@ -30,7 +30,7 @@ Il cuore del programma non è un semplice generatore random, ma una struttura cr
 3.  **Bit Scrambling:** L'output della rete viene "mischiato" scambiando il byte alto con quello basso (`(hash >> 8) | (hash << 8)`). Questo distrugge la linearità spaziale, impedendo che numeri vicini in input finiscano vicini sullo schermo.
 4.  **Rejection Sampling:** Se il numero generato corrisponde a una coordinata valida (0-799), il pixel viene disegnato. Altrimenti, viene scartato istantaneamente.
 
-## 🛠 Compilazione ed Esecuzione
+## Compilazione ed Esecuzione
 
 ### Prerequisiti
 * Compilatore GCC o Clang.
